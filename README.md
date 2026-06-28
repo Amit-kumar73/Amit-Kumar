@@ -11,7 +11,7 @@
 
 - 📝 I regularly write articles on [C Sharp Corner](C Sharp Corner)
 
-- 📫 How to reach me **devbytes0078@gmail.com**
+- 📫 How to reach me **amitkumar341860@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1EImBXQQZEqZz3yAji-8VyV4HoDx-_zmL/view?usp=drive_link](https://drive.google.com/file/d/1EImBXQQZEqZz3yAji-8VyV4HoDx-_zmL/view?usp=drive_link)
 
